@@ -6,7 +6,7 @@
 
 2.极境电商（微信号：JiJingShop）：在闲鱼上挂出网赚业务薅羊毛而来的商品。
 
-3.自媒体业务（微信号：ChaoBP）：运营抖音短视频账号@[极境](https://www.douyin.com/user/MS4wLjABAAAARvM56wt_3sBEt0OCLEcBGvsGBxpvegEHq63yJwUF5CY) 利用短视频带货，
+3.短视频业务（微信号：ChaoBP）：运营抖音短视频账号@[极境](https://www.douyin.com/user/MS4wLjABAAAARvM56wt_3sBEt0OCLEcBGvsGBxpvegEHq63yJwUF5CY) 利用短视频带货，
 
 目前收入37单。
 4.荷鲁斯基金（微信号：HorusFund）：投资海外股票基金。
