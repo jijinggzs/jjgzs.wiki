@@ -13,6 +13,7 @@
 3.短视频业务（微信号：ChaoBP）：运营抖音短视频账号@[极境](https://www.douyin.com/user/MS4wLjABAAAARvM56wt_3sBEt0OCLEcBGvsGBxpvegEHq63yJwUF5CY) 利用短视频带货，
 
 目前收入37单。
+
 4.荷鲁斯基金（微信号：HorusFund）：投资海外股票基金。
 
 5.万物智享科技（微信号：WWZXKJ）：热爱智能电子科技产品，拥有5部业务手机、一台笔记本电脑、多个电子维修工具箱、一个各种线材收纳包。擅长各种智能电子科技产品软硬件技术，提供全面技术支持。
