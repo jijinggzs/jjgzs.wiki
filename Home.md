@@ -8,7 +8,7 @@
 
                                 未来会将店铺建立在更多电商平台。
 
-3.短视频业务（微信号：ChaoBP）：运营抖音短视频带货账号@[极境](https://www.douyin.com/user/MS4wLjABAAAARvM56wt_3sBEt0OCLEcBGvsGBxpvegEHq63yJwUF5CY) 。
+3.短视频带货业务（微信号：ChaoBP）：运营抖音短视频带货账号@[极境](https://www.douyin.com/user/MS4wLjABAAAARvM56wt_3sBEt0OCLEcBGvsGBxpvegEHq63yJwUF5CY) 。
 
 4.荷鲁斯基金（微信号：HorusFund）：投资海外股票基金。
 
