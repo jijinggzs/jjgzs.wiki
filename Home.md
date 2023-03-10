@@ -4,7 +4,11 @@
 
 1.网赚业务（微信号：JiJingGZS）：薅各大厂商活动的羊毛。
 
-2.极境电商（微信号：JiJingShop）：在闲鱼上挂出网赚业务薅羊毛而来的商品。
+2.极境电商（微信号：JiJingShop）：供货商管理→极境电商→购物用户。
+
+                                 我们第一家店铺建立在闲鱼平台-闲鱼搜索：极境小店
+
+                                                 未来会将店铺建立在更多电商平台。
 
 3.短视频业务（微信号：ChaoBP）：运营抖音短视频账号@[极境](https://www.douyin.com/user/MS4wLjABAAAARvM56wt_3sBEt0OCLEcBGvsGBxpvegEHq63yJwUF5CY) 利用短视频带货，
 
